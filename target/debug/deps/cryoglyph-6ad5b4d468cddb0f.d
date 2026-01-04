@@ -1,0 +1,11 @@
+C:\Users\nmdpk\Downloads\windows-7-activation-tool-main\windows-7-activation-tool-rust\target\debug\deps\cryoglyph-6ad5b4d468cddb0f.d: C:\Users\nmdpk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cryoglyph-0.1.0\src\lib.rs C:\Users\nmdpk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cryoglyph-0.1.0\src\cache.rs C:\Users\nmdpk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cryoglyph-0.1.0\src\error.rs C:\Users\nmdpk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cryoglyph-0.1.0\src\text_atlas.rs C:\Users\nmdpk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cryoglyph-0.1.0\src\text_render.rs C:\Users\nmdpk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cryoglyph-0.1.0\src\viewport.rs C:\Users\nmdpk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cryoglyph-0.1.0\src\shader.wgsl
+
+C:\Users\nmdpk\Downloads\windows-7-activation-tool-main\windows-7-activation-tool-rust\target\debug\deps\libcryoglyph-6ad5b4d468cddb0f.rmeta: C:\Users\nmdpk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cryoglyph-0.1.0\src\lib.rs C:\Users\nmdpk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cryoglyph-0.1.0\src\cache.rs C:\Users\nmdpk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cryoglyph-0.1.0\src\error.rs C:\Users\nmdpk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cryoglyph-0.1.0\src\text_atlas.rs C:\Users\nmdpk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cryoglyph-0.1.0\src\text_render.rs C:\Users\nmdpk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cryoglyph-0.1.0\src\viewport.rs C:\Users\nmdpk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cryoglyph-0.1.0\src\shader.wgsl
+
+C:\Users\nmdpk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cryoglyph-0.1.0\src\lib.rs:
+C:\Users\nmdpk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cryoglyph-0.1.0\src\cache.rs:
+C:\Users\nmdpk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cryoglyph-0.1.0\src\error.rs:
+C:\Users\nmdpk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cryoglyph-0.1.0\src\text_atlas.rs:
+C:\Users\nmdpk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cryoglyph-0.1.0\src\text_render.rs:
+C:\Users\nmdpk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cryoglyph-0.1.0\src\viewport.rs:
+C:\Users\nmdpk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cryoglyph-0.1.0\src\shader.wgsl:
