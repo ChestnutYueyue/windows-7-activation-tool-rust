@@ -1,0 +1,42 @@
+[package]
+name = "windows-7-activation-tool"
+version = "1.0.0"
+edition = "2021"
+authors = ["Rust Rewrite"]
+description = "Windows 7 电话激活工具 - Rust 重构版"
+license = "MIT"
+
+[dependencies]
+# GUI 框架
+iced = { version = "0.14.0", features = ["tokio"] }
+
+# 异步运行时
+tokio = { version = "1", features = ["full"] }
+
+# HTTP 客户端（使用 native-tls 以兼容 Windows 7）
+reqwest = { version = "0.13.1", features = ["json", "native-tls"], default-features = false }
+
+# JSON 处理
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# 错误处理
+anyhow = "1.0"
+thiserror = "2.0.17"
+
+# 编码处理（用于解决中文乱码）
+encoding_rs = "0.8"
+
+# URL 编码
+urlencoding = "2.1"
+
+# 打开默认浏览器
+open = "5"
+
+[target.'cfg(windows)'.build-dependencies]
+winres = "0.1"
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
