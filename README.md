@@ -1,4 +1,4 @@
-# Windows 7 电话激活工具
+# Windows 7 网络激活工具
 
 基于 Rust + iced 0.14 的现代化 Windows 7 电话激活工具，自动完成密钥验证与激活流程。
 
